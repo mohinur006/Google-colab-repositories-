@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyNxJdxBVYddALKUQGEUU1m6",
+      "authorship_tag": "ABX9TyP1PLaDMj1beAhegLYnGUoU",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -50,7 +50,7 @@
         }
       ],
       "source": [
-        "⁵import matplotlib.pyplot as plt\n",
+        "import matplotlib.pyplot as plt\n",
         "import numpy as np\n",
         "x=np.array([0,6])\n",
         "y=np.array([0,250])\n",
