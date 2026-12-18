@@ -1,0 +1,186 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyN7BXlAkkfI5T4mdXs83f3k",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/mohinur006/Google-colab-repositories-/blob/main/Kitob%20narxlari%20va%20dori%20tashxislari\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 10,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "iOUfjVl7Mx8K",
+        "outputId": "0016e742-ed4e-4acc-d698-936989650a28"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Kasallik belgisini kiriting: Qandli diabet\n",
+            "Insufor [Shifokor bilan maslahatlashing]\n"
+          ]
+        }
+      ],
+      "source": [
+        "\n",
+        "def kasallik_tashxisi(belgi):\n",
+        "    if belgi == \"Istima\":\n",
+        "        return \"Parasetamol iching\"\n",
+        "    elif belgi == \"Bosh og'rig'i\":\n",
+        "        return \"Bolnol, Analgin\"\n",
+        "    elif belgi == \"Tish og'rig'i\":\n",
+        "        return \"Korflam\"\n",
+        "    elif belgi == \"Bolalar uchun vitamin\":\n",
+        "        return \"Pikovit\"\n",
+        "    elif belgi == \"Burun bitishi\":\n",
+        "        return \"Zvyozdchka\"\n",
+        "    elif belgi == \"Gripp\":\n",
+        "        return \"Taylol fen hot\"\n",
+        "    elif belgi == \"Tomoq og`rig`i\":\n",
+        "        return \"Ambroksol\"\n",
+        "    elif belgi == \"Bolalarda isitma\":\n",
+        "        return \"Ibuklin\"\n",
+        "    elif belgi == \"Qorin og`rig`i\":\n",
+        "        return \"Lacto-G\"\n",
+        "    elif belgi == \"Qandli diabet\":\n",
+        "        return \"Insufor [Shifokor bilan maslahatlashing]\"\n",
+        "    else:\n",
+        "        return \"Shifokorga murojaat qiling\"\n",
+        "\n",
+        "\n",
+        "belgi = input(\"Kasallik belgisini kiriting: \")\n",
+        "natija = kasallik_tashxisi(belgi)\n",
+        "print(natija)\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def kitob_narxi(belgi):\n",
+        "    if belgi == \"AR-Rahiqul Maxtum\":\n",
+        "        return \"95.000\"\n",
+        "    elif belgi == \"Fiqh ilmi tarixi va rivojlanish bosqichlari\":\n",
+        "        return \"52.000\"\n",
+        "    elif belgi == \"Barzah hayoti\":\n",
+        "        return \"28.000\"\n",
+        "    elif belgi == \"Maxfiy hujjatlar\":\n",
+        "        return \"41.000\"\n",
+        "    elif belgi == \"Metin qoyalar\":\n",
+        "        return \"80.000\"\n",
+        "    elif belgi == \"Fiqhul muyassar\":\n",
+        "        return \"43.000\"\n",
+        "    elif belgi == \"Imom Hasan va Imom Husayn\":\n",
+        "        return \"53.000\"\n",
+        "    elif belgi == \"Payg`ambarlar tarixi\":\n",
+        "        return \"135.000\"\n",
+        "    elif belgi == \"Mahmud G`aznaviy\":\n",
+        "        return \"52.000\"\n",
+        "    elif belgi == \"Sahobalarning uylari\":\n",
+        "        return \"45.000\"\n",
+        "    elif belgi == \"O`lim gullari\":\n",
+        "        return \"59.000\"\n",
+        "    elif belgi == \"Majolisi Hakimul umma\":\n",
+        "        return \"70.000\"\n",
+        "    elif belgi == \"Muxtasar-ul fiqhul Hanafiy\":\n",
+        "        return \"95.000\"\n",
+        "    elif belgi == \"Sodiq sahobalar qissasi\":\n",
+        "        return \"81.000\"\n",
+        "    elif belgi == \"Qashqirlar makoni\":\n",
+        "        return \"39.000\"\n",
+        "    elif belgi == \"Lider xarizmasi\":\n",
+        "        return \"36.000\"\n",
+        "    elif belgi == \"Qizil ajdarho\":\n",
+        "        return \"55.000\"\n",
+        "    elif belgi == \"Xandonpista nazariyasi\":\n",
+        "        return \"85.000\"\n",
+        "    elif belgi == \"Insoniyat yulduzlari\":\n",
+        "        return \"109.000\"\n",
+        "    elif belgi == \"Qurtubaning oltin asri\":\n",
+        "        return \"38.000\"\n",
+        "    elif belgi == \"Makka, Ka`ba, Zamzam tarixi\":\n",
+        "        return \"50.000\"\n",
+        "    elif belgi == \"Qora yomg`ir\":\n",
+        "        return \"62.000\"\n",
+        "    elif belgi == \"Uning so`nggi so`zlari\":\n",
+        "        return \"59.000\"\n",
+        "    elif belgi == \"Nabaviy masjid atrofidagi sahobalarning uylari\":\n",
+        "        return \"45.000\"\n",
+        "    elif belgi == \"Ishqning mehrobi Yusuf\":\n",
+        "        return \"62.000\"\n",
+        "    elif belgi == \"Rosulullohda go`zal o`rnak bor\":\n",
+        "        return \"22.000\"\n",
+        "    elif belgi == \"Umar al-Foruq\":\n",
+        "        return \"35.000\"\n",
+        "    elif belgi == \"Chunki siz Muhammadsiz\":\n",
+        "        return \"30.000\"\n",
+        "    elif belgi == \"Sahobalardek bo`ling\":\n",
+        "        return \"38.000\"\n",
+        "    elif belgi == \"Jannat bog`lari\":\n",
+        "        return \"47.000\"\n",
+        "    elif belgi == \"Ulamo g`ayratli bo`lsa\":\n",
+        "        return \"30.000\"\n",
+        "    elif belgi == \"Mukoshafatul qulub\":\n",
+        "        return \"92.000\"\n",
+        "    elif belgi == \"Qaysar\":\n",
+        "        return \"70.000\"\n",
+        "    elif belgi == \"Salohiddin Ayyubiy\":\n",
+        "        return \"53.000\"\n",
+        "    elif belgi == \"Yonayotgan Buxoro\":\n",
+        "        return \"53.000\"\n",
+        "    elif belgi == \"Alvido Buxoro\":\n",
+        "        return \"63.000\"\n",
+        "    elif belgi == \"Tanasiz aql\":\n",
+        "        return \"75.000\"\n",
+        "    elif belgi == \"Qalbingni isloh qil\":\n",
+        "        return \"30.000\"\n",
+        "    else:\n",
+        "        return \"Kitob do`konlaridan qidiring\"\n",
+        "belgi = input(\"Kitob nomini kiriting: \")\n",
+        "print(kitob_narxi(belgi))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "iJJLbB32RG1Y",
+        "outputId": "67079b16-25da-4981-94d8-5d6926342dcf"
+      },
+      "execution_count": 13,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Kitob nomini kiriting: Salohiddin Ayyubiy\n",
+            "53.000\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
